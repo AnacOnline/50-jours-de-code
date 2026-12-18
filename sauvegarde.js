@@ -8,7 +8,7 @@ class Sauvegarde {
     static sauvegarderJSON(nomFichier, donnees) {
 
         // Créer le dossier s'il n'existe pas
-        const dossier = 'sauvegrade/json';
+        const dossier = 'sauvegarde/json';
 
         fs.mkdirSync(dossier, { recursive: true });
 
@@ -32,7 +32,7 @@ class Sauvegarde {
     static sauvegarderCSV(nomFichier, donnees) {
 
         // Créer le dossier s'il n'existe pas
-        const dossier = 'sauvegrade/csv';
+        const dossier = 'sauvegarde/csv';
 
         fs.mkdirSync(dossier, { recursive: true });
 
