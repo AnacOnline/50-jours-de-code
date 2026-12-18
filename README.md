@@ -1,57 +1,50 @@
-# 50 jours de code
+# Exercices de programmation — Python
 
-> Défi personnel de 50 jours de programmation : exercices quotidiens, défis algorithmiques et petits projets, du jour 1 au jour 50.
+## Présentation
 
-Ce dépôt a été initialement créé dans le cadre de tests de collaboration sur GitHub à l'EST Ibn Tofail, au sein de la filière 2CIA. Il a ensuite évolué vers un projet individuel consacré à l'apprentissage, à la pratique et à l'amélioration des compétences en programmation.
+Cette branche est consacrée à la pratique et à l'apprentissage du langage Python, dans le cadre du défi des 50 jours de programmation.
 
-## Organisation du dépôt
+Elle regroupe des exercices quotidiens, des défis algorithmiques et des projets pratiques permettant de développer progressivement ses compétences dans ce langage.
 
-Le dépôt est organisé en plusieurs branches Git, chacune dédiée à un langage de programmation. Chaque branche contient ses propres exercices, son `README.md` et ses fichiers de sauvegarde.
+## Contenu
 
-| Branche | Langage | Progression |
-| --- | --- | --- |
-| [`python`](https://github.com/AnacOnline/50-jours-de-code/tree/python) | Python | Jour 1 → Jour 8 |
-| [`java`](https://github.com/AnacOnline/50-jours-de-code/tree/java) | Java | Jour 1 → Jour 4 |
-| [`cpp`](https://github.com/AnacOnline/50-jours-de-code/tree/cpp) | C++ | Jour 1 → Jour 6 |
-| [`javascript`](https://github.com/AnacOnline/50-jours-de-code/tree/javascript) | JavaScript | Jour 1 → Jour 4 |
-| [`ruby`](https://github.com/AnacOnline/50-jours-de-code/tree/ruby) | Ruby | Jour 1 → Jour 4 |
-
-## Contenu du dépôt
-
-- Exercices quotidiens de programmation.
-- Défis pratiques et algorithmiques.
+- Exercices de programmation (`day1_ex.py` → `day8_ex.py`).
+- Problèmes et défis algorithmiques.
 - Manipulation des structures de données.
-- Projets simples et expérimentations.
-- Suivi de la progression sur 50 jours.
+- Applications des concepts fondamentaux.
+- Petits projets pratiques.
+- Expérimentations et apprentissage de nouvelles fonctionnalités.
 
 ## Objectifs
 
-- Renforcer les compétences en programmation.
-- Explorer et pratiquer différents langages.
-- Améliorer les capacités de résolution de problèmes.
-- Approfondir la maîtrise de Git et GitHub.
-- Développer de bonnes pratiques de programmation et de gestion de versions.
+- Maîtriser progressivement les bases de Python.
+- Améliorer la logique et la résolution de problèmes.
+- Pratiquer à travers des exercices réguliers.
+- Découvrir les fonctionnalités et les bonnes pratiques du langage.
+- Développer des solutions propres, lisibles et structurées.
 
-## Utiliser le dépôt
+## Organisation
 
-Cloner le dépôt puis se placer sur la branche du langage souhaité :
+Les exercices et les projets sont organisés progressivement afin de faciliter le suivi de l'apprentissage et de la progression.
 
-```bash
-git clone https://github.com/AnacOnline/50-jours-de-code.git
-cd 50-jours-de-code
-git checkout python
-```
+Chaque fichier ou dossier correspond à un exercice, un défi ou un projet spécifique :
 
-Remplacer `python` par `java`, `cpp`, `javascript` ou `ruby` selon le langage.
+- `day1_ex.py` → `day8_ex.py` : exercices quotidiens.
+- `sauvegarde/` : fichiers CSV et JSON générés par les exercices.
+- `requirements.txt` : dépendances Python du projet.
+
+## Progression
+
+Ce travail s'inscrit dans un défi personnel de 50 jours de programmation. Le contenu de cette branche est régulièrement enrichi par de nouveaux exercices et projets.
+
+## Remarque
+
+> Cette branche est dédiée exclusivement au langage Python. Pour découvrir les exercices réalisés dans d'autres langages, consultez les autres branches du dépôt principal.
 
 ## Licence
 
 Ce projet est distribué sous licence MIT. Voir le fichier [LICENSE](LICENSE).
 
-## Auteur
+---
 
-Créé et maintenu par [@AnacOnline](https://github.com/AnacOnline).
-
-## Remarque
-
-> Ce projet et ce dépôt sont activement maintenus et régulièrement mis à jour.
+Dépôt principal : [AnacOnline/50-jours-de-code](https://github.com/AnacOnline/50-jours-de-code)
