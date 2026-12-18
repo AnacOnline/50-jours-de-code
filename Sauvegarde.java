@@ -14,9 +14,9 @@
 //     public static void sauvegarderJSON(
 //             String nomFichier, Object donnees) throws IOException {
 
-//         Files.createDirectories(Paths.get("sauvegrade/json"));
+//         Files.createDirectories(Paths.get("sauvegarde/json"));
 
-//         String chemin = "sauvegrade/json/" + nomFichier + ".json";
+//         String chemin = "sauvegarde/json/" + nomFichier + ".json";
 
 //         try (Writer writer = new FileWriter(chemin)) {
 //             gson.toJson(donnees, writer);
@@ -30,9 +30,9 @@
 //             String nomFichier,
 //             String contenu) throws IOException {
 
-//         Files.createDirectories(Paths.get("sauvegrade/csv"));
+//         Files.createDirectories(Paths.get("sauvegarde/csv"));
 
-//         String chemin = "sauvegrade/csv/" + nomFichier + ".csv";
+//         String chemin = "sauvegarde/csv/" + nomFichier + ".csv";
 
 //         try (Writer writer = new FileWriter(chemin)) {
 //             writer.write(contenu);
@@ -57,9 +57,9 @@ public class Sauvegarde {
     public static void sauvegarderJSON(
             String nomFichier, Object donnees) throws IOException {
 
-        Files.createDirectories(Paths.get("sauvegrade/json"));
+        Files.createDirectories(Paths.get("sauvegarde/json"));
 
-        String chemin = "sauvegrade/json/" + nomFichier + ".json";
+        String chemin = "sauvegarde/json/" + nomFichier + ".json";
 
         try (Writer writer = new FileWriter(chemin)) {
             gson.toJson(donnees, writer);
@@ -71,9 +71,9 @@ public class Sauvegarde {
     public static void sauvegarderCSV(
             String nomFichier, String contenu) throws IOException {
 
-        Files.createDirectories(Paths.get("sauvegrade/csv"));
+        Files.createDirectories(Paths.get("sauvegarde/csv"));
 
-        String chemin = "sauvegrade/csv/" + nomFichier + ".csv";
+        String chemin = "sauvegarde/csv/" + nomFichier + ".csv";
 
         try (Writer writer = new FileWriter(chemin)) {
             writer.write(contenu);
