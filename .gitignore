@@ -1,3 +1,36 @@
-venv
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+env/
 
-__pycache__
+# Java
+*.class
+*.jar
+
+# C / C++
+*.exe
+*.out
+*.o
+*.obj
+
+# Node.js
+node_modules/
+npm-debug.log*
+
+# Ruby
+vendor/bundle/
+.bundle/
+
+# Jekyll (documentation site)
+_site/
+.jekyll-cache/
+.sass-cache/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

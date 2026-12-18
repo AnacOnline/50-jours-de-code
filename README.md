@@ -1,45 +1,50 @@
-# Exercices de programmation – [PYTHON]
+# Exercices de programmation — Python
 
 ## Présentation
 
-Cette branche est consacrée à la pratique et à l'apprentissage du langage [PYTHON], dans le cadre du défi des 50 jours de programmation.
+Cette branche est consacrée à la pratique et à l'apprentissage du langage Python, dans le cadre du défi des 50 jours de programmation.
 
 Elle regroupe des exercices quotidiens, des défis algorithmiques et des projets pratiques permettant de développer progressivement ses compétences dans ce langage.
 
 ## Contenu
-    - Exercices de programmation.
-    - Problèmes et défis algorithmiques.
-    - Manipulation des structures de données.
-    - Applications des concepts fondamentaux.
-    - Petits projets pratiques.
-    - Expérimentations et apprentissage de nouvelles fonctionnalités.
+
+- Exercices de programmation (`day1_ex.py` → `day8_ex.py`).
+- Problèmes et défis algorithmiques.
+- Manipulation des structures de données.
+- Applications des concepts fondamentaux.
+- Petits projets pratiques.
+- Expérimentations et apprentissage de nouvelles fonctionnalités.
+
 ## Objectifs
-    - Maîtriser progressivement les bases de [PYTHON].
-    - Améliorer la logique et la résolution de problèmes.
-    - Pratiquer à travers des exercices réguliers.
-    - Découvrir les fonctionnalités et les bonnes pratiques du langage.
-    - Développer des solutions propres, lisibles et structurées.
-    
+
+- Maîtriser progressivement les bases de Python.
+- Améliorer la logique et la résolution de problèmes.
+- Pratiquer à travers des exercices réguliers.
+- Découvrir les fonctionnalités et les bonnes pratiques du langage.
+- Développer des solutions propres, lisibles et structurées.
+
 ## Organisation
 
 Les exercices et les projets sont organisés progressivement afin de faciliter le suivi de l'apprentissage et de la progression.
 
-Chaque fichier ou dossier correspond à un exercice, un défi ou un projet spécifique.
+Chaque fichier ou dossier correspond à un exercice, un défi ou un projet spécifique :
+
+- `day1_ex.py` → `day8_ex.py` : exercices quotidiens.
+- `sauvegarde/` : fichiers CSV et JSON générés par les exercices.
+- `requirements.txt` : dépendances Python du projet.
 
 ## Progression
 
-Ce travail s'inscrit dans un défi personnel de 50 jours de programmation.
-
-Le contenu de cette branche est régulièrement enrichi par de nouveaux exercices et projets.
-
-Licence et droits d'auteur
-
-© 2026 rocker_bell. Tous droits réservés.
-
-Ce projet et son code source sont la propriété exclusive de leur propriétaire.
-
-Toute utilisation, reproduction, modification ou distribution non autorisée est strictement interdite.
+Ce travail s'inscrit dans un défi personnel de 50 jours de programmation. Le contenu de cette branche est régulièrement enrichi par de nouveaux exercices et projets.
 
 ## Remarque
 
-> Cette branche est dédiée exclusivement au langage [PYTHON]. Pour découvrir les exercices réalisés dans d'autres langages, consultez les autres branches du dépôt principal.
+> Cette branche est dédiée exclusivement au langage Python. Pour découvrir les exercices réalisés dans d'autres langages, consultez les autres branches du dépôt principal.
+
+## Licence
+
+Ce projet est distribué sous licence MIT. Voir le fichier [LICENSE](LICENSE).
+
+---
+
+Dépôt principal : [AnacOnline/50-jours-de-code](https://github.com/AnacOnline/50-jours-de-code)
