@@ -9,7 +9,8 @@ Elle regroupe des exercices quotidiens, des défis algorithmiques et des projets
 ## Contenu
 
 - Exercices de programmation (`day1_ex1.java` → `day3_ex.java`).
-- Sauvegarde de données en JSON et CSV (`Sauvegarde.java`).
+- Données de base partagées (`Data.java`).
+- Sauvegarde des données de `Data.java` en JSON et CSV (`Sauvegarde.java`).
 - Problèmes et défis algorithmiques.
 - Manipulation des structures de données.
 - Applications des concepts fondamentaux.
@@ -31,15 +32,27 @@ Les exercices et les projets sont organisés progressivement afin de faciliter l
 Chaque fichier ou dossier correspond à un exercice, un défi ou un projet spécifique :
 
 - `day1_ex1.java` → `day3_ex.java` : exercices quotidiens.
-- `Sauvegarde.java` : utilitaire de sauvegarde JSON / CSV.
-- `sauvegarde/` : fichiers générés par les exercices.
+- `Data.java` : modèle (`Etudiant`, `EtudiantRecord`) et données de base partagées (`etudiants_dict`, `etudiants_listes`, `etudiants_tuple`, `competences`, `registre_etudiants`, `date_inscription`, `etudiant_1`, `etudiants`).
+- `Sauvegarde.java` : sauvegarde les données de `Data.java` en CSV et JSON (mêmes fichiers que la branche Python).
+- `sauvegarde/` : fichiers générés par `Sauvegarde.java` (`sauvegarde/csv/` et `sauvegarde/json/`).
+
+Fichiers générés par `Sauvegarde.java` (6 jeux de données × 2 formats) :
+
+| Données | CSV | JSON |
+| --- | --- | --- |
+| `etudiants_listes` | `sauvegarde/csv/etudiants_listes.csv` | `sauvegarde/json/etudiants_listes.json` |
+| `etudiants_tuple` | `sauvegarde/csv/etudiants_tuple.csv` | `sauvegarde/json/etudiants_tuple.json` |
+| `etudiants_dict` | `sauvegarde/csv/etudiants_dict.csv` | `sauvegarde/json/etudiants_dict.json` |
+| `competences` | `sauvegarde/csv/competences.csv` | `sauvegarde/json/competences.json` |
+| `registre_etudiants` | `sauvegarde/csv/registre_etudiants.csv` | `sauvegarde/json/registre_etudiants.json` |
+| `etudiants` (namedtuple) | `sauvegarde/csv/etudiants_namedtuple.csv` | `sauvegarde/json/etudiants_namedtuple.json` |
 
 ## Dépendance Gson
 
 `Sauvegarde.java` utilise la bibliothèque [Gson](https://github.com/google/gson) pour écrire du JSON. Le fichier `gson-2.15.0.jar` n'est pas versionné : téléchargez-le depuis Maven Central et placez-le à la racine de la branche avant de compiler :
 
 ```bash
-javac -cp gson-2.15.0.jar Sauvegarde.java
+javac -cp gson-2.15.0.jar Data.java Sauvegarde.java
 java -cp ".;gson-2.15.0.jar" Sauvegarde
 ```
 
