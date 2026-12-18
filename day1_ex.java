@@ -2,7 +2,7 @@ import java.util.Scanner;
 import java.util.Arrays;
 import java.util.List;
 
-public class day1_ex1 {
+public class day1_ex {
 
     public static void main(String[] args) {
         // Initialize Scanner for user input

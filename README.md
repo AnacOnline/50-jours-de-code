@@ -8,7 +8,7 @@ Elle regroupe des exercices quotidiens, des défis algorithmiques et des projets
 
 ## Contenu
 
-- Exercices de programmation (`day1_ex1.java` → `day3_ex.java`).
+- Exercices de programmation (`day1_ex.java` → `day3_ex.java`).
 - Données de base partagées (`Data.java`).
 - Sauvegarde des données de `Data.java` en JSON et CSV (`Sauvegarde.java`).
 - Problèmes et défis algorithmiques.
@@ -31,7 +31,7 @@ Les exercices et les projets sont organisés progressivement afin de faciliter l
 
 Chaque fichier ou dossier correspond à un exercice, un défi ou un projet spécifique :
 
-- `day1_ex1.java` → `day3_ex.java` : exercices quotidiens.
+- `day1_ex.java` → `day3_ex.java` : exercices quotidiens.
 - `Data.java` : modèle (`Etudiant`, `EtudiantRecord`) et données de base partagées (`etudiants_dict`, `etudiants_listes`, `etudiants_tuple`, `competences`, `registre_etudiants`, `date_inscription`, `etudiant_1`, `etudiants`).
 - `Sauvegarde.java` : sauvegarde les données de `Data.java` en CSV et JSON (mêmes fichiers que la branche Python).
 - `sauvegarde/` : fichiers générés par `Sauvegarde.java` (`sauvegarde/csv/` et `sauvegarde/json/`).
