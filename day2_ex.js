@@ -1,12 +1,20 @@
 
 import fs from "node:fs";
 
+// Lecture de toute l'entree standard une seule fois (une valeur par ligne)
+const lignes = fs.readFileSync(0, "utf-8").split(/\r?\n/);
+let indexLigne = 0;
+
+function lireLigne() {
+    return (lignes[indexLigne++] ?? "").trim();
+}
+
 
 // Declaration des variables
 const startupNumbers = [1, 2, 3];
 
 console.log("Entrer un nombre :");
-const inputNumber = Number(fs.readFileSync(0, "utf-8").trim()); 
+const inputNumber = Number(lireLigne());
 
 const listNumber = [...startupNumbers];
 const floatInput = parseFloat(inputNumber);
@@ -50,7 +58,7 @@ function verificationType() {
 console.log("Entrer la taille du tableau :");
 
 // 3. Creation automatique d'un tableau
-const inputArraySize = Number(fs.readFileSync(0, "utf-8").trim()); 
+const inputArraySize = Number(lireLigne());
 
 const inputNumbers = [];
 
@@ -59,7 +67,7 @@ function arrayListHandle() {
     for (let i = 1; i <= inputArraySize; i++) {
         console.log(`Entrer le nombre ${i} :`)
 
-        const number = Number(fs.readFileSync(0, "utf-8").trim()); 
+        const number = Number(lireLigne());
 
         inputNumbers.push(number);
 

@@ -1,6 +1,6 @@
 
-const fs = require('fs');
-const path = require('path');
+import fs from "node:fs";
+import path from "node:path";
 
 class Sauvegarde {
 
@@ -58,4 +58,4 @@ class Sauvegarde {
 
 }
  
-module.exports = Sauvegarde;
+export default Sauvegarde;
