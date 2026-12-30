@@ -39,6 +39,12 @@ for index, array in enumerate(csv_results, start=1):
 print("\n=== JSON TABLES ===")
 for index, item in enumerate(json_results, start=1):
     print(f"\n--- JSON File #{index} ---")
-    # Works best if JSON is a list of dictionaries or a dictionary
-    df_json = pd.json_normalize(item)
+    if isinstance(item, list) and all(isinstance(element, dict) for element in item):
+        df_json = pd.json_normalize(item)
+    elif isinstance(item, list) and all(isinstance(element, list) for element in item):
+        df_json = pd.DataFrame(item)
+    elif isinstance(item, dict):
+        df_json = pd.DataFrame.from_dict(item, orient="index").rename_axis("id").reset_index()
+    else:
+        df_json = pd.DataFrame({"valeur": item})
     print(df_json.to_string(index=False))

@@ -17,7 +17,7 @@ def existence_verification(input_number):
         print(f'"nombre existant {input_number}, indice {startup_numbers.index(input_number)}')
 
     else:
-        print(f"nombre introuvale entrer un nombre dans l'ensemble, {list(number)}")
+        print(f"nombre introuvale entrer un nombre dans l'ensemble, {list(startup_numbers)}")
 
 
 
@@ -70,8 +70,9 @@ def calculate(a, b):
 
 existence_verification(input_number);
 
-verification_type();
+interlopation_type();
 
 array_list_handle();
 
-calculate(input_number, startup_numbers.index(input_number));
+if input_number in startup_numbers:
+    calculate(input_number, startup_numbers.index(input_number));

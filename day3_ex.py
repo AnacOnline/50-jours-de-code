@@ -34,7 +34,7 @@ class mini_calculator:
         print(f'type string_number, {type(self.to_string())}')
         print(f'type square_input_number, {type(self.input_number)}')
 
-    def calculer(self, numbers_list.index(input_number)):
+    def calculer(self, index):
         match self.operation:
             case "+":
                 return f"sum = {self.input_number + index}"
@@ -48,13 +48,19 @@ class mini_calculator:
                 else:
                     print("Division par zéro")
             case "//":
-                return f"div = {self.input_number // index}"
+                if index != 0:
+                    return f"div = {self.input_number // index}"
+                else:
+                    print("Division par zéro")
             case "%":
-                return f"modulo = {self.input_number % index}"
+                if index != 0:
+                    return f"modulo = {self.input_number % index}"
+                else:
+                    print("Division par zéro")
             case _:
                 print("Opération non prise en compte")
                 return None
 
 
 calculer1 = mini_calculator([1, 2, 3, 7], 3, '*');
-print(calculer1.calculer(0))
+print(calculer1.calculer(calculer1.numbers_list.index(calculer1.input_number)))
