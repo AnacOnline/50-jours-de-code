@@ -8,7 +8,7 @@ Elle regroupe des exercices quotidiens, des défis algorithmiques et des projets
 
 ## Contenu
 
-- Exercices de programmation (`day1_ex.py` → `day8_ex.py`).
+- Exercices de programmation (`day1_ex.py` → `day10_ex.py`).
 - Problèmes et défis algorithmiques.
 - Manipulation des structures de données.
 - Applications des concepts fondamentaux.
@@ -29,7 +29,7 @@ Les exercices et les projets sont organisés progressivement afin de faciliter l
 
 Chaque fichier ou dossier correspond à un exercice, un défi ou un projet spécifique :
 
-- `day1_ex.py` → `day8_ex.py` : exercices quotidiens.
+- `day1_ex.py` → `day10_ex.py` : exercices quotidiens.
 - `sauvegarde/` : fichiers CSV et JSON générés par les exercices.
 - `requirements.txt` : dépendances Python du projet.
 
