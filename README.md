@@ -8,7 +8,7 @@ Elle regroupe des exercices quotidiens, des défis algorithmiques et des projets
 
 ## Contenu
 
-- Exercices de programmation (`day1_ex.rb` → `day6_ex.rb`).
+- Exercices de programmation (`day1_ex.rb` → `day7_ex.rb`).
 - Sauvegarde de données en JSON et CSV (`sauvegarde.rb`).
 - Problèmes et défis algorithmiques.
 - Manipulation des structures de données.
@@ -30,7 +30,7 @@ Les exercices et les projets sont organisés progressivement afin de faciliter l
 
 Chaque fichier ou dossier correspond à un exercice, un défi ou un projet spécifique :
 
-- `day1_ex.rb` → `day6_ex.rb` : exercices quotidiens.
+- `day1_ex.rb` → `day7_ex.rb` : exercices quotidiens.
 - `sauvegarde.rb` : utilitaire de sauvegarde JSON / CSV.
 
 ## Progression
