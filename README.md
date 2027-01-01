@@ -8,7 +8,7 @@ Elle regroupe des exercices quotidiens, des défis algorithmiques et des projets
 
 ## Contenu
 
-- Exercices de programmation (`day1_ex.js` → `day5_ex.js`).
+- Exercices de programmation (`day1_ex.js` → `day7_ex.js`).
 - Sauvegarde de données en JSON et CSV (`sauvegarde.js`).
 - Problèmes et défis algorithmiques.
 - Manipulation des structures de données.
@@ -30,7 +30,7 @@ Les exercices et les projets sont organisés progressivement afin de faciliter l
 
 Chaque fichier ou dossier correspond à un exercice, un défi ou un projet spécifique :
 
-- `day1_ex.js` → `day5_ex.js` : exercices quotidiens.
+- `day1_ex.js` → `day7_ex.js` : exercices quotidiens.
 - `sauvegarde.js` : utilitaire de sauvegarde JSON / CSV.
 - `package.json` : configuration Node.js du projet.
 
