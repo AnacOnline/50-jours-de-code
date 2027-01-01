@@ -8,7 +8,7 @@ Elle regroupe des exercices quotidiens, des défis algorithmiques et des projets
 
 ## Contenu
 
-- Exercices de programmation (`day1_ex1.cpp` → `day6_ex.cpp`).
+- Exercices de programmation (`day1_ex1.cpp` → `day7_ex.cpp`).
 - Structures et données partagées (`data.h`, `data.cpp`).
 - Sauvegarde de données en CSV et JSON (`sauvegarde/`).
 - Problèmes et défis algorithmiques.
@@ -31,7 +31,7 @@ Les exercices et les projets sont organisés progressivement afin de faciliter l
 
 Chaque fichier ou dossier correspond à un exercice, un défi ou un projet spécifique :
 
-- `day1_ex1.cpp` → `day6_ex.cpp` : exercices quotidiens.
+- `day1_ex1.cpp` → `day7_ex.cpp` : exercices quotidiens.
 - `data.h` / `data.cpp` : structures et données partagées entre les exercices.
 - `sauvegarde/` : fichiers CSV et JSON générés par les exercices.
 
